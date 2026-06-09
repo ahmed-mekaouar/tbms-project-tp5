@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="tbms.gui.controller.MainController"
+            prefWidth="1024" prefHeight="700">
+    <top>
+        <VBox>
+            <MenuBar>
+                <Menu text="Connection">
+                    <MenuItem text="Switch / Reconnect" fx:id="menuReconnect" onAction="#handleReconnect"/>
+                </Menu>
+            </MenuBar>
+        </VBox>
+    </top>
+    <center>
+        <TabPane fx:id="tabPane">
+            <Tab text="Reservations"   fx:id="tabReservations"   closable="false"/>
+            <Tab text="Passengers"     fx:id="tabPassengers"     closable="false"/>
+            <Tab text="Trips"          fx:id="tabTrips"          closable="false"/>
+            <Tab text="Booking Groups" fx:id="tabBookingGroups"  closable="false"/>
+        </TabPane>
+    </center>
+</BorderPane>

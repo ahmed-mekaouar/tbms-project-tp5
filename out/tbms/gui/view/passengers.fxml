@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="10" style="-fx-padding:10;"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="tbms.gui.controller.PassengersController">
+
+    <TableView fx:id="tablePassengers" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colPassId"        text="ID"              prefWidth="60"/>
+            <TableColumn fx:id="colFirstName"     text="First Name"      prefWidth="120"/>
+            <TableColumn fx:id="colLastName"      text="Last Name"       prefWidth="120"/>
+            <TableColumn fx:id="colDateOfBirth"   text="Date of Birth"   prefWidth="110"/>
+            <TableColumn fx:id="colNationalId"    text="National ID"     prefWidth="130"/>
+            <TableColumn fx:id="colPhoneNumber"   text="Phone"           prefWidth="120"/>
+            <TableColumn fx:id="colGuardianName"  text="Guardian"        prefWidth="120"/>
+            <TableColumn fx:id="colGuardianPhone" text="Guardian Phone"  prefWidth="130"/>
+            <TableColumn fx:id="colHandicapped"   text="Handicapped"     prefWidth="90"/>
+            <TableColumn fx:id="colProfession"    text="Profession"      prefWidth="120"/>
+        </columns>
+    </TableView>
+
+    <GridPane hgap="10" vgap="6">
+        <Label text="First Name:"       GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="fieldFirstName"      GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Last Name:"        GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+        <TextField fx:id="fieldLastName"       GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+        <Label text="Date of Birth:"    GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <DatePicker fx:id="fieldDateOfBirth"    GridPane.rowIndex="1" GridPane.columnIndex="1" promptText="Select date"/>
+        <Label text="National ID:"      GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+        <TextField fx:id="fieldNationalId"     GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+        <Label text="Phone Number:"     GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="fieldPhoneNumber"    GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+        <Label text="Guardian Name:"    GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+        <TextField fx:id="fieldGuardianName"   GridPane.rowIndex="2" GridPane.columnIndex="3"/>
+
+        <Label text="Guardian Phone:"   GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="fieldGuardianPhone"  GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+        <Label text="Handicapped:"      GridPane.rowIndex="3" GridPane.columnIndex="2"/>
+        <CheckBox fx:id="checkHandicapped"      GridPane.rowIndex="3" GridPane.columnIndex="3"/>
+
+        <Label text="Profession:"       GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <TextField fx:id="fieldProfession"     GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="10">
+        <Button text="Load All"   onAction="#handleLoadPassengers"/>
+        <Button text="Insert"     onAction="#handleInsertPassenger"/>
+        <Button text="Update"     onAction="#handleUpdatePassenger"/>
+        <Button text="Delete"     onAction="#handleDeletePassenger"/>
+    </HBox>
+
+    <Label fx:id="labelStatus" style="-fx-text-fill: green;"/>
+</VBox>

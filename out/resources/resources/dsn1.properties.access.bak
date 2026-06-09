@@ -1,0 +1,4 @@
+jdbc.driver   = net.ucanaccess.jdbc.UcanaccessDriver
+jdbc.url      = jdbc:ucanaccess://tbms_access.accdb;newDatabaseVersion=V2010
+jdbc.username =
+jdbc.password =

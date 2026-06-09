@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<VBox spacing="16" style="-fx-padding:40; -fx-alignment:center;"
+      prefWidth="500" prefHeight="380"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="tbms.gui.controller.LoginController">
+
+    <Label text="TBMS - Secure Login" style="-fx-font-size:20; -fx-font-weight:bold;"/>
+
+    <GridPane hgap="12" vgap="10" alignment="CENTER">
+        <Label text="Server:"         GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="comboServer" GridPane.rowIndex="0" GridPane.columnIndex="1"
+                  prefWidth="280"/>
+
+        <Label text="Client:"         GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="comboClient" GridPane.rowIndex="1" GridPane.columnIndex="1"
+                  prefWidth="280"/>
+
+        <Label text="Client Keystore:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <HBox spacing="6"              GridPane.rowIndex="2" GridPane.columnIndex="1">
+            <TextField fx:id="fieldKeystorePath" prefWidth="220" editable="false"/>
+            <Button text="Browse..."  onAction="#browseKeystore"/>
+        </HBox>
+
+        <Label text="Keystore Password:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <PasswordField fx:id="fieldKeystorePassword" GridPane.rowIndex="3" GridPane.columnIndex="1"
+                       prefWidth="280"/>
+
+        <Label text="Truststore:"     GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <Label fx:id="labelTruststore" text="(auto-filled)" style="-fx-font-style:italic;"
+               GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <Button text="Connect" onAction="#handleConnect"
+            style="-fx-font-size:14; -fx-pref-width:160; -fx-pref-height:36;"/>
+
+    <Label fx:id="labelLoginStatus" style="-fx-text-fill:red;"/>
+</VBox>

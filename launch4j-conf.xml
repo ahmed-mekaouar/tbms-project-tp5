@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>console</headerType>
+  <jar>C:\Users\Ahmed\Downloads\Uni\EnvDev\TP5\tbms_project\tbms-signed.jar</jar>
+  <outfile>C:\Users\Ahmed\Downloads\Uni\EnvDev\TP5\tbms_project\tbms-signed.exe</outfile>
+  <errTitle></errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl></downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>true</stayAlive>
+  <restartOnCrash>true</restartOnCrash>
+  <manifest></manifest>
+  <icon></icon>
+  <classPath>
+    <mainClass>tbms.Main</mainClass>
+    <cp>lib/mysql-connector-j-9.7.0.jar</cp>
+    <cp>lib/javafx-sdk-21.0.11/lib/javafx.base.jar</cp>
+    <cp>lib/javafx-sdk-21.0.11/lib/javafx.controls.jar</cp>
+    <cp>lib/javafx-sdk-21.0.11/lib/javafx.fxml.jar</cp>
+    <cp>lib/javafx-sdk-21.0.11/lib/javafx.graphics.jar</cp>
+    <cp>lib/javafx-sdk-21.0.11/lib/javafx.swing.jar</cp>
+    <cp>lib/javafx-sdk-21.0.11/lib/javafx.web.jar</cp>
+    <cp>lib/javafx-sdk-21.0.11/lib/javafx.media.jar</cp>
+  </classPath>
+  <jre>
+    <path>%JAVA_HOME%;%PATH%</path>
+    <requiresJdk>true</requiresJdk>
+    <requires64Bit>true</requires64Bit>
+    <minVersion></minVersion>
+    <maxVersion></maxVersion>
+  </jre>
+  <versionInfo>
+    <fileVersion>1.0.0.0</fileVersion>
+    <txtFileVersion>1.0.0.0</txtFileVersion>
+    <fileDescription>TBMS</fileDescription>
+    <copyright>Ahmed Mekaouar</copyright>
+    <productVersion>1.0.0.0</productVersion>
+    <txtProductVersion>1.0.0.0</txtProductVersion>
+    <productName>TBMS</productName>
+    <companyName>TBMS</companyName>
+    <internalName>TBMS</internalName>
+    <originalFilename>tbms-signed.exe</originalFilename>
+    <trademarks></trademarks>
+    <language>ENGLISH_US</language>
+  </versionInfo>
+</launch4jConfig>

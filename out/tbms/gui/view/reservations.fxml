@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="10" style="-fx-padding:10;"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="tbms.gui.controller.ReservationsController">
+
+    <TableView fx:id="tableReservations" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colResId"         text="ID"          prefWidth="60"/>
+            <TableColumn fx:id="colResPassenger"   text="Passenger"   prefWidth="180"/>
+            <TableColumn fx:id="colResTrip"        text="Trip"        prefWidth="220"/>
+            <TableColumn fx:id="colResStatus"      text="Status"      prefWidth="100"/>
+            <TableColumn fx:id="colResPayStatus"   text="Payment"     prefWidth="120"/>
+            <TableColumn fx:id="colResAmountDue"   text="Due (TND)"   prefWidth="90"/>
+            <TableColumn fx:id="colResAmountPaid"  text="Paid (TND)"  prefWidth="90"/>
+            <TableColumn fx:id="colResNotes"       text="Notes"       prefWidth="200"/>
+            <TableColumn fx:id="colResNotesEncrypted" text="Notes (encrypted)" prefWidth="260"/>
+            <TableColumn fx:id="colResEncPrivateReqDec" text="Req (decrypted)" prefWidth="180"/>
+            <TableColumn fx:id="colResEncPrivateReqRaw" text="Req (raw)" prefWidth="260"/>
+        </columns>
+    </TableView>
+
+    <GridPane hgap="10" vgap="6">
+        <Label text="Passenger ID:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="fieldPassengerId" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Trip ID:"       GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+        <TextField fx:id="fieldTripId"       GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+        <Label text="Group ID:"      GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="fieldGroupId"      GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <Label text="Status:"        GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+        <ComboBox  fx:id="comboStatus"       GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+        <Label text="Amount Due:"    GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="fieldAmountDue"    GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+        <Label text="Notes:"         GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+        <TextField fx:id="fieldNotes"        GridPane.rowIndex="2" GridPane.columnIndex="3"/>
+        <Label text="Enc Private Req:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="fieldEncPrivateReq" GridPane.rowIndex="3" GridPane.columnIndex="1" GridPane.columnSpan="3"/>
+    </GridPane>
+
+    <HBox spacing="10">
+        <Button text="Load All"   onAction="#handleLoadReservations"/>
+        <Button text="Insert"     onAction="#handleInsertReservation"/>
+        <Button text="Update"     onAction="#handleUpdateReservation"/>
+        <Button text="Delete"     onAction="#handleDeleteReservation"/>
+        <Button text="Calc Fare"  onAction="#handleCalculateFee"/>
+    </HBox>
+
+    <Label fx:id="labelStatus" style="-fx-text-fill: green;"/>
+</VBox>

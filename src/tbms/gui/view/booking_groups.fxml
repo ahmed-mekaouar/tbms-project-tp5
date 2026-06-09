@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="10" style="-fx-padding:10;"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="tbms.gui.controller.BookingGroupsController">
+
+    <TableView fx:id="tableBookingGroups" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colGroupId" text="Group ID" prefWidth="100"/>
+            <TableColumn fx:id="colTripId"  text="Trip ID"  prefWidth="100"/>
+        </columns>
+    </TableView>
+
+    <GridPane hgap="10" vgap="6">
+        <Label text="Group ID:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="fieldGroupId" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Trip ID:"  GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+        <TextField fx:id="fieldTripId" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+    </GridPane>
+
+    <HBox spacing="10">
+        <Button text="Load All" onAction="#handleLoadGroups"/>
+        <Button text="Insert"   onAction="#handleInsertGroup"/>
+        <Button text="Update"   onAction="#handleUpdateGroup"/>
+        <Button text="Delete"   onAction="#handleDeleteGroup"/>
+    </HBox>
+
+    <Label fx:id="labelStatus" style="-fx-text-fill: green;"/>
+</VBox>
